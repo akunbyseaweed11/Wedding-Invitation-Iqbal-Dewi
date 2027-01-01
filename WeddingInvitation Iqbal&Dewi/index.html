@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Undangan Pernikahan Dewi &amp; Iqbal</title>
+  <meta name="description" content="Kami mengundang Anda untuk hadir di hari bahagia kami.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#4a7dab">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Undangan Pernikahan Dewi &amp; Iqbal">
+  <meta property="og:description" content="Kami mengundang Anda untuk hadir di hari bahagia kami.">
+  <meta property="og:image" content="https://akunbyseaweed11.github.io/Wedding-Invitation-Iqbal-Dewi-by-Seaweed_11/images/og.webp">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <script type="module" crossorigin src="./assets/main-eEAdQY5S.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/config-fQXcHINQ.js">
+  <link rel="stylesheet" crossorigin href="./assets/main-DLki14dw.css">
+</head>
+<body class="locked">
+  <noscript><p class="noscript">Aktifkan JavaScript untuk membuka undangan ini.</p></noscript>
+  <p class="demo-badge" id="demo-badge" hidden></p>
+
+  <!-- COVER: amplop bersegel -->
+  <div class="cover" id="cover" role="dialog" aria-modal="true" aria-label="Sampul undangan">
+    <div class="flap left"></div>
+    <div class="flap right"></div>
+    <div class="flap bottom"></div>
+    <div class="flap top">
+      <img class="sprig s1" src="./images/ornaments/sprig.webp" alt="">
+      <img class="sprig s2" src="./images/ornaments/sprig.webp" alt="">
+    </div>
+    <div class="cover-text cover-top">
+      <p class="eyebrow">The Wedding of</p>
+      <h1 class="names" data-couple></h1>
+      <p data-main-date></p>
+    </div>
+    <button type="button" class="seal" id="open-invitation" aria-label="Buka Undangan">
+      <img src="./images/ornaments/seal.webp" alt="">
+    </button>
+    <div class="cover-text cover-bottom">
+      <p>Kepada Yth.</p>
+      <p class="guest" data-guest-name>Tamu Undangan</p>
+      <p class="hint">Ketuk segel untuk membuka undangan</p>
+    </div>
+  </div>
+
+  <!-- Panel kiri, hanya tampil di desktop -->
+  <aside class="side" aria-hidden="true">
+    <img src="./images/ornaments/garden.webp" alt="">
+    <div>
+      <p>The Wedding of</p>
+      <p class="names" data-couple></p>
+      <p data-main-date></p>
+    </div>
+  </aside>
+
+  <main class="page" id="content" tabindex="-1" inert>
+
+    <!-- HERO: taman -->
+    <section class="garden" id="home">
+      <img class="garden-art" src="./images/ornaments/garden.webp" alt="">
+      <img class="garden-frame top" src="./images/ornaments/frame-top.webp" alt="">
+      <img class="garden-frame bottom" src="./images/ornaments/frame-bottom.webp" alt="">
+      <img class="butterfly b1" src="./images/ornaments/butterfly.webp" alt="">
+      <img class="butterfly b2" src="./images/ornaments/butterfly.webp" alt="">
+      <div class="garden-text">
+        <p class="eyebrow">The Wedding of</p>
+        <h2 class="names stacked" id="hero-names"></h2>
+        <p data-main-date></p>
+      </div>
+    </section>
+
+    <!-- FOTO UTAMA -->
+    <section class="scene portrait">
+      <img class="arch hero-photo reveal" data-photo="hero" alt="Foto Iqbal dan Dewi">
+      <div class="panel reveal">
+        <img class="butterfly b3" src="./images/ornaments/butterfly.webp" alt="">
+        <p class="small">Kepada Yth. Bapak/Ibu/Saudara/i</p>
+        <p class="guest" data-guest-name>Tamu Undangan</p>
+      </div>
+    </section>
+
+    <!-- KUTIPAN -->
+    <section class="band quote" id="quote">
+      <img class="emblem reveal" src="./images/ornaments/sprig.webp" alt="">
+      <h2 class="title reveal" data-quote="title"></h2>
+      <p class="arabic reveal" lang="ar" dir="rtl" data-quote="arabic"></p>
+      <p class="reveal" data-quote="translation"></p>
+      <p class="reveal"><strong data-quote="source"></strong></p>
+    </section>
+
+    <!-- MEMPELAI -->
+    <section class="scene" id="mempelai">
+      <div class="capsule">
+        <img class="emblem reveal" src="./images/ornaments/seal.webp" alt="">
+        <h2 class="title reveal" data-greeting="title"></h2>
+        <p class="reveal" data-greeting="text"></p>
+        <div id="couple-list"></div>
+      </div>
+    </section>
+
+    <!-- COUNTDOWN -->
+    <section class="band countdown" id="countdown">
+      <img class="fade-photo" data-photo="countdown" alt="" loading="lazy">
+      <h2 class="title reveal">Countdown</h2>
+      <div class="count-grid reveal" id="count-grid" role="timer" aria-label="Hitung mundur">
+        <div><b data-unit="days">0</b><span>Hari</span></div>
+        <div><b data-unit="hours">0</b><span>Jam</span></div>
+        <div><b data-unit="minutes">0</b><span>Menit</span></div>
+        <div><b data-unit="seconds">0</b><span>Detik</span></div>
+      </div>
+      <p class="count-status" id="count-status" hidden></p>
+      <div id="save-date">
+        <a class="btn btn-gold" id="google-calendar" target="_blank" rel="noopener">🔔 Save The Date</a>
+        <button type="button" class="link-btn" id="download-ics">Unduh file kalender (.ics)</button>
+      </div>
+    </section>
+
+    <!-- ACARA -->
+    <section class="scene" id="acara">
+      <div class="panel wide">
+        <h2 class="title reveal">Wedding Event</h2>
+        <div id="event-list"></div>
+      </div>
+    </section>
+
+    <!-- LOVE STORY -->
+    <section class="band" id="story">
+      <div class="card-brown story reveal">
+        <h2 class="title">Love Story</h2>
+        <p class="small center" data-story-tagline></p>
+        <div id="story-list"></div>
+      </div>
+    </section>
+
+    <!-- GALERI -->
+    <section class="band" id="galeri">
+      <h2 class="title reveal">Our Gallery</h2>
+      <div class="gallery-grid" id="gallery-grid"></div>
+    </section>
+
+    <!-- HADIAH -->
+    <section class="scene" id="gift">
+      <div class="panel wide tan">
+        <h2 class="title reveal">Wedding Gift</h2>
+        <p class="reveal" data-gift-message></p>
+        <div id="gift-list"></div>
+      </div>
+    </section>
+
+    <!-- RSVP & UCAPAN -->
+    <section class="band" id="ucapan">
+      <h2 class="title reveal">Wedding Wish</h2>
+      <div class="wish-card">
+        <p class="wish-total" id="wish-total">0 Ucapan</p>
+        <div class="stats">
+          <div class="yes"><b data-stat="attending">0</b>Hadir</div>
+          <div class="no"><b data-stat="not_attending">0</b>Tidak Hadir</div>
+          <div class="maybe"><b data-stat="undecided">0</b>Masih Ragu</div>
+        </div>
+        <form id="rsvp-form">
+          <label>Nama <input name="guest_name" required minlength="2" maxlength="80" autocomplete="name"></label>
+          <label>Ucapan <textarea name="wish_message" rows="3" maxlength="500"></textarea></label>
+          <label>Konfirmasi Kehadiran
+            <select name="attendance_status" required>
+              <option value="">Pilih</option>
+              <option value="attending">Hadir</option>
+              <option value="not_attending">Tidak hadir</option>
+              <option value="undecided">Masih ragu</option>
+            </select>
+          </label>
+          <label id="count-field" hidden>Jumlah tamu <input name="guest_count" type="number" min="1" value="1"></label>
+          <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button type="submit" class="btn btn-maroon">Kirim</button>
+          <p class="form-status" id="rsvp-status" role="status"></p>
+        </form>
+        <ul class="wish-list" id="wish-list"></ul>
+      </div>
+    </section>
+
+    <!-- PENUTUP -->
+    <section class="scene closing" id="closing">
+      <div class="capsule arch-top">
+        <img class="arch reveal" data-photo="closing" alt="Foto kedua mempelai" loading="lazy">
+        <p class="reveal" data-closing></p>
+        <div class="turut reveal" id="turut">
+          <h3 id="turut-title"></h3>
+          <ul id="turut-list"></ul>
+        </div>
+        <h2 class="names reveal" data-couple></h2>
+      </div>
+    </section>
+
+    <footer class="credit" id="credit">
+      <span id="credit-label"></span>
+      <a id="credit-link" target="_blank" rel="noopener"></a>
+    </footer>
+  </main>
+
+  <div class="floating" id="floating" hidden>
+    <button type="button" id="autoscroll" aria-label="Mulai gulir otomatis" aria-pressed="false">⌄</button>
+    <button type="button" id="music-toggle" aria-label="Putar musik" aria-pressed="false"><span>♫</span></button>
+  </div>
+
+  <nav class="bottom-nav" id="bottom-nav" aria-label="Navigasi undangan" hidden>
+    <a href="#home" aria-label="Beranda"><svg viewBox="0 0 24 24"><path d="M3 11 12 3l9 8M5 10v10h14V10"/></svg></a>
+    <a href="#mempelai" aria-label="Mempelai"><svg viewBox="0 0 24 24"><path d="M12 20S3 14 3 8.5A4.5 4.5 0 0 1 12 6a4.5 4.5 0 0 1 9 2.500C21 14 12 20 12 20Z"/></svg></a>
+    <a href="#acara" aria-label="Acara"><svg viewBox="0 0 24 24"><path d="M4 5h16v16H4zM4 10h16M8 2v5M16 2v5"/></svg></a>
+    <a href="#galeri" aria-label="Galeri"><svg viewBox="0 0 24 24"><path d="M3 7h4l2-3h6l2 3h4v13H3zM12 17a3.500 3.500 0 1 0 0-7 3.500 3.500 0 0 0 0 7Z"/></svg></a>
+    <a href="#ucapan" aria-label="Ucapan"><svg viewBox="0 0 24 24"><path d="M4 4h16v13H10l-5 4v-4H4zM8 9h8M8 13h5"/></svg></a>
+  </nav>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Foto galeri">
+    <button type="button" class="lightbox-close" aria-label="Tutup">✕</button>
+    <div class="swiper">
+      <div class="swiper-wrapper"></div>
+      <div class="swiper-pagination"></div>
+      <button type="button" class="swiper-button-prev" aria-label="Sebelumnya"></button>
+      <button type="button" class="swiper-button-next" aria-label="Berikutnya"></button>
+    </div>
+  </dialog>
+
+  <audio id="bg-music" loop preload="auto"></audio>
+  <div class="toast" id="toast" role="status"></div>
+
+</body>
+</html>

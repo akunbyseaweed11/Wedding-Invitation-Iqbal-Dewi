@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>Generator Link WhatsApp</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <script type="module" crossorigin src="../assets/generator-ZsMl0Bn_.js"></script>
+  <link rel="modulepreload" crossorigin href="../assets/config-fQXcHINQ.js">
+  <link rel="stylesheet" crossorigin href="../assets/generator-BH4Pn0HZ.css">
+</head>
+<body>
+  <main>
+    <h1>Generator Undangan WhatsApp</h1>
+    <p>Satu penerima per proses. Nama dan nomor tidak disimpan.</p>
+    <p class="warn" id="local-warning" hidden>Link masih mengarah ke komputer ini. Isi <code>baseUrl</code> di config.js atau buka generator dari website yang sudah online.</p>
+
+    <form id="generator" autocomplete="off" novalidate>
+      <label for="name">Nama penerima</label>
+      <input id="name" maxlength="80" placeholder="Contoh: Bude Widari & Suami">
+      <label for="phone">Nomor HP</label>
+      <input id="phone" type="tel" inputmode="tel" placeholder="0812 3456 7890">
+      <p class="error" id="error" role="alert"></p>
+
+      <label for="link">Link undangan</label>
+      <input id="link" readonly>
+      <label for="message">Pesan</label>
+      <textarea id="message" rows="12" readonly></textarea>
+
+      <button type="submit" id="send">Buka WhatsApp</button>
+      <div class="row">
+        <button type="button" id="copy-link">Salin Link Undangan</button>
+        <button type="button" id="copy-message">Salin Pesan</button>
+      </div>
+      <button type="reset">Kosongkan</button>
+      <p id="status" role="status"></p>
+    </form>
+  </main>
+</body>
+</html>
